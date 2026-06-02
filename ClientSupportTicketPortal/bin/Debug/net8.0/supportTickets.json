@@ -1,0 +1,19 @@
+[
+  {
+    "TicketId": 5001,
+    "ClientId": 1002,
+    "IssueTitle": "User logged onto website with password failures",
+    "IssueDescription": "User attempted to log in too many times",
+    "Category": "Security Issue",
+    "Priority": "High",
+    "Status": "Resolved",
+    "DateCreated": "2026-06-02T16:07:00.3803533-07:00",
+    "DateClosed": null,
+    "Notes": [
+      {
+        "NoteText": "Local IT attempted to reset password without success.",
+        "DateAdded": "2026-06-02T16:07:49.7919929-07:00"
+      }
+    ]
+  }
+]

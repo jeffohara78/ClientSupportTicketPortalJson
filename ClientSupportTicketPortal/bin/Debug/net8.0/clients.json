@@ -1,0 +1,16 @@
+[
+  {
+    "ClientId": 1001,
+    "CompanyName": "The Nail Files",
+    "ContactName": "Shanna O\u0027Hara",
+    "ContactEmail": "ShannaOhara123@gmail.com",
+    "ServicePlan": "Custom"
+  },
+  {
+    "ClientId": 1002,
+    "CompanyName": "Maili Auto Service",
+    "ContactName": "Jeff Johnson",
+    "ContactEmail": "jjjohnson1@gmail.com",
+    "ServicePlan": "Cybersecurity Monitoring"
+  }
+]

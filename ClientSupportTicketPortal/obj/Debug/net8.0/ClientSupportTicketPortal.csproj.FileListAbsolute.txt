@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\bin\Debug\net8.0\ClientSupportTicketPortal.exe
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\bin\Debug\net8.0\ClientSupportTicketPortal.deps.json
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\bin\Debug\net8.0\ClientSupportTicketPortal.runtimeconfig.json
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\bin\Debug\net8.0\ClientSupportTicketPortal.dll
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\bin\Debug\net8.0\ClientSupportTicketPortal.pdb
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.dll
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\refint\ClientSupportTicketPortal.dll
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.pdb
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ClientSupportTicketPortal.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\ClientSupportTicketPortal\ClientSupportTicketPortal\obj\Debug\net8.0\ref\ClientSupportTicketPortal.dll
